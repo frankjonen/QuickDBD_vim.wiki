@@ -19,5 +19,5 @@ Once you invoked `:NR` a few times you have to do some cleanup. I found <kbd>CON
 To reduce that finger tango I added this to my `.vimrc`: `nnoremap <silent> <F4> <C-w>1<C-w>`. Now I just have to press <kbd>F4</kbd> which is a bit nicer given I use this a lot.
 
 When you're done it looks like this:
-![Narrowing example](/images/narrowed_columns.jpg)
+![Narrowing example](https://github.com/frankjonen/QuickDBD_vim/raw/master/images/narrowed_columns.jpg)
 
